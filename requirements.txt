@@ -1,0 +1,17 @@
+# Compact dependency summary for source inspection.
+# Hardware-specific PyTorch wheel indexes are intentionally omitted.
+torch==1.13.0
+torch-geometric==2.4.0
+pytorch-lightning==2.2.0
+torchmetrics==1.3.0
+numpy<2
+pandas==1.5.3
+scipy
+scikit-learn
+PyYAML
+rdkit
+tqdm
+networkx==2.8.7
+matplotlib==3.6.1
+imageio==2.34.0
+wandb==0.16.3
